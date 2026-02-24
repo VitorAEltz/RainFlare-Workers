@@ -17,6 +17,7 @@ import {
   Shield
 } from 'lucide-react';
 import Link from 'next/link';
+import GlobeComponent from '@/components/Globe';
 
 export default function Home() {
   return (
@@ -147,28 +148,13 @@ export default function Home() {
       <section className="py-32 px-6 border-t border-white/5 bg-grid-pattern relative overflow-hidden">
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-[#f38020]/5 rounded-full blur-[120px] pointer-events-none"></div>
         
-        <div className="max-w-6xl mx-auto text-center mb-20 relative z-10">
+        <div className="max-w-6xl mx-auto text-center mb-10 relative z-10">
           <h2 className="text-4xl md:text-5xl font-bold mb-6 tracking-tight">Region: Earth</h2>
           <p className="text-gray-400 text-lg max-w-2xl mx-auto">Our smart network positions your workloads optimally — close to users, close to data.</p>
         </div>
 
-        <div className="max-w-5xl mx-auto relative h-[500px] mb-24 flex items-center justify-center">
-          {/* Abstract Globe Representation */}
-          <div className="absolute inset-0 flex items-center justify-center opacity-40">
-            <div className="w-[600px] h-[600px] rounded-full border border-[#f38020]/20 bg-[radial-gradient(circle_at_center,rgba(243,128,32,0.1)_0%,transparent_70%)]"></div>
-            <div className="absolute w-[450px] h-[450px] rounded-full border border-[#f38020]/40 border-dashed animate-[spin_60s_linear_infinite]"></div>
-            <div className="absolute w-[300px] h-[300px] rounded-full border border-[#f38020]/20 animate-[spin_40s_linear_infinite_reverse]"></div>
-          </div>
-          
-          <div className="relative z-10 flex flex-col md:flex-row gap-12 w-full justify-between items-center px-12">
-            <div className="bg-[#111]/80 backdrop-blur-md border border-[#f38020]/40 p-6 rounded-2xl max-w-xs shadow-[0_0_30px_rgba(243,128,32,0.1)]">
-              <div className="text-[#f38020] font-bold text-2xl mb-2">4.5x faster</div>
-              <p className="text-sm text-gray-400 leading-relaxed">Faster for 95% of round trips by running Workers near your backend, not you.</p>
-            </div>
-            <div className="bg-[#111]/80 backdrop-blur-md border border-[#f38020]/40 p-6 rounded-2xl max-w-xs shadow-[0_0_30px_rgba(243,128,32,0.1)]">
-              <p className="text-sm text-gray-400 leading-relaxed"><span className="text-white font-semibold">95% of the world&apos;s</span> Internet-connected population is reached by RainFlare within 50ms.</p>
-            </div>
-          </div>
+        <div className="w-full max-w-5xl mx-auto relative mb-24">
+          <GlobeComponent />
         </div>
 
         <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 relative z-10">
